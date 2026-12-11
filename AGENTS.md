@@ -46,7 +46,7 @@ AI/ML nodes for Continuum workflows: an autonomous agent built on the Claude Cod
 
 ## Dependencies (from Maven Central)
 
-`continuum-commons:0.0.20`, `continuum-worker-springboot-starter:0.0.20` (platform version in `gradle.properties` → `continuumPlatformVersion`)
+`continuum-commons:0.0.23`, `continuum-worker-springboot-starter:0.0.23` (platform version in `gradle.properties` → `continuumPlatformVersion`)
 
 ## Build
 
@@ -60,4 +60,4 @@ Container: `docker build -t <base> docker/agent-worker-base`, then `./gradlew :w
 
 ## Stack
 
-Kotlin 2.2.0, Spring Boot 4, Jackson 3 (`tools.jackson.*`), JDK 21, Claude Code CLI, FreeMarker, Python 3.10+ (Unsloth, PyTorch, transformers, peft, trl)
+Kotlin 2.4, Spring Boot 4.2, Jackson 3 (`tools.jackson.*`), JDK 25, Gradle 9.9.4, Claude Code CLI, FreeMarker, Python 3.10+ (Unsloth, PyTorch, transformers, peft, trl)
