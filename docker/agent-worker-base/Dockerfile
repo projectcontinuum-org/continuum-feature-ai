@@ -8,7 +8,7 @@
 #
 # Build locally:
 #   docker build -t projectcontinuum/continuum-feature-ai-worker-base:dev docker/agent-worker-base
-FROM eclipse-temurin:21-jre
+FROM eclipse-temurin:25-jre
 
 ARG TARGETARCH
 # Claude Code release channel ("stable", "latest") or an exact version, e.g. "2.1.204"

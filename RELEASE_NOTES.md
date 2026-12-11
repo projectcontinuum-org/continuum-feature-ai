@@ -1,3 +1,12 @@
+# continuum-feature-ai 0.0.8 (unreleased)
+
+CONTNM-203: moves the repository to Java 25, Gradle 9.9.4 and platform `0.0.23`.
+
+- **JDK 25 and Gradle 9.9.4 are required to build.** The Gradle wrapper is updated, the CI workflow (`generic-module-builder.yml`) and the devcontainer (`mcr.microsoft.com/devcontainers/java:25-bookworm`) use JDK 25.
+- **Platform `0.0.23`** (`continuum-commons` and `continuum-worker-springboot-starter`) is the compile baseline; README, CONTRIBUTING and AGENTS.md are updated.
+- **Worker base image rebuilt on `eclipse-temurin:25-jre`.** `docker/agent-worker-base/VERSION.txt` goes from `0.0.2` to `0.0.3`, so the worker image is built `FROM projectcontinuum/continuum-feature-ai-worker-base:0.0.3`. Publish the base image (`worker-base-image.yml`) before the worker image; the worker needs it.
+- Cosmetic: the empty read loop in `ClaudeCliRunner` no longer triggers a Kotlin 2.4 unused-expression warning (no behaviour change).
+
 # continuum-feature-ai 0.0.7 (proposed)
 
 This release adds the **Claude AI Agent** node, which runs an autonomous Claude Code agent once per input row. It also adds the container image and chart changes the node needs, and moves the module to platform `0.0.21` (Spring Boot 4, Jackson 3).

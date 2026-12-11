@@ -4,11 +4,11 @@
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Kotlin-2.2.0-blue?logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Kotlin-2.4-blue?logo=kotlin&logoColor=white" alt="Kotlin">
   <img src="https://img.shields.io/badge/Claude_Code-Agent-orange" alt="Claude Code">
   <img src="https://img.shields.io/badge/Python-Unsloth-yellow?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/LoRA-Fine--Tuning-purple" alt="LoRA">
-  <img src="https://img.shields.io/badge/JDK-21-red" alt="JDK 21">
+  <img src="https://img.shields.io/badge/JDK-25-red" alt="JDK 25">
 </div>
 
 ---
@@ -152,8 +152,8 @@ Shared libraries from [Continuum](https://github.com/projectcontinuum-org/contin
 
 | Dependency | Purpose |
 |-----------|---------|
-| `continuum-commons:0.0.20` | Base node model, data types, Parquet/S3 utilities |
-| `continuum-worker-springboot-starter:0.0.20` | Worker framework — registers nodes with Temporal |
+| `continuum-commons:0.0.23` | Base node model, data types, Parquet/S3 utilities |
+| `continuum-worker-springboot-starter:0.0.23` | Worker framework — registers nodes with Temporal |
 
 ---
 
@@ -161,7 +161,7 @@ Shared libraries from [Continuum](https://github.com/projectcontinuum-org/contin
 
 ### Prerequisites
 
-- **JDK 21** — [Eclipse Temurin](https://adoptium.net/) recommended
+- **JDK 25** — [Eclipse Temurin](https://adoptium.net/) recommended
 - **Claude Code CLI** — For the Claude AI Agent node (see above)
 - **Python 3.10+** — For the Unsloth training environment
 - **Docker & Docker Compose** — For local infrastructure

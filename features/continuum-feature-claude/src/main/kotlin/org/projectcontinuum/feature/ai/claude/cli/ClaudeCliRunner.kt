@@ -290,7 +290,9 @@ class ClaudeCliRunner(
       val bytes = minOf(channel.size(), STDERR_TAIL_CHARS * 4L).toInt()
       val buffer = ByteBuffer.allocate(bytes)
       channel.position(channel.size() - bytes)
-      while (buffer.hasRemaining() && channel.read(buffer) >= 0) Unit
+      while (buffer.hasRemaining() && channel.read(buffer) >= 0) {
+        // Keep reading until the buffer is full or the end of the file is reached
+      }
       String(buffer.array(), 0, buffer.position(), Charsets.UTF_8).trim().takeLast(STDERR_TAIL_CHARS)
     }
   } catch (_: IOException) {

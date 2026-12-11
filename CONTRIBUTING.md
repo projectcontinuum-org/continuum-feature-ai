@@ -12,7 +12,7 @@ By contributing, you agree that your contributions are licensed under the [Apach
 
 ## Development setup
 
-You will need **JDK 21** ([Eclipse Temurin](https://adoptium.net/) is recommended). Docker is needed to run the local stack.
+You will need **JDK 25** ([Eclipse Temurin](https://adoptium.net/) is recommended). Docker is needed to run the local stack.
 
 ```bash
 git clone https://github.com/<your-username>/continuum-feature-ai.git
